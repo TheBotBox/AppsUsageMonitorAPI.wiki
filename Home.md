@@ -9,6 +9,7 @@ The goal of this library is to provide an easy API to access the usage stats of 
 **[Implementation](#implementation)**   
 **[API Usage](#api-usage)**  
 
+
 # Requirements    
 1. Minimum SDK Version - API Level 21 
 2. Usage Permissions - As this library mostly works on top of **UsageStatsManager**, most methods of which require the permission **android.permission.PACKAGE_USAGE_STATS**  
@@ -39,6 +40,7 @@ For that, declare below line in the application's ```Manifest.xml```
         else
             Monitor.requestUsagePermission();
 ```
+# Fetch list of all application 
 
 Once, permission has been granted, one can easily fetch the list of application used by calling,
 ```
@@ -91,6 +93,8 @@ Final Implementation of the UsageLibrary may look like below:
 <img src="https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/snapshots/shot_1.png" width="200">
 <img src="https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/snapshots/shot_2.png" width="200">
 <img src="https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/snapshots/shot_3.png" width="200">   
+
+# Fetch Usage for a specific package
 
 
 
