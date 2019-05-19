@@ -94,7 +94,8 @@ Final Implementation of the UsageLibrary may look like below:
 <img src="https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/snapshots/shot_2.png" width="200">
 <img src="https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/snapshots/shot_3.png" width="200">   
 
-# Fetch Usage for a specific package
+# Fetch Usage for a specific package  
+updating soon..
 
 
 
