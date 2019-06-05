@@ -95,7 +95,11 @@ Final Implementation of the UsageLibrary may look like below:
 <img src="https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/snapshots/shot_3.png" width="200">   
 
 # Fetch Usage for a specific package  
-updating soon..
+To query the usage details for any specific package is as simple as it can get.
+```
+Monitor.scan().queryFor(this).whichPackage("package.to.query").fetchFor(Duration.TODAY);
+``` 
+
 
 
 
