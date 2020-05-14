@@ -1,6 +1,8 @@
  * [Introduction](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki)
+ * [Requirement](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki/Requirement)
  * [Getting Started](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki/Getting-Started) 
  * [AndroidX Support](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki/AndroidX-Support) 
+ * [Initial Setup](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki/Initial-Setup) 
   * [Features](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki/Features)
     * [All Application Usage](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki/All-Application-Usage)
     * [Query for a package](https://github.com/TheBotBox/AppsUsageMonitorAPI/wiki/Query-for-a-package)
