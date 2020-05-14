@@ -1,4 +1,4 @@
-# Fetch list of all application 
+###  Fetch the list of all application 
 
 Once, permission has been granted, one can easily fetch the list of application used by calling,
 ```
@@ -48,7 +48,7 @@ Final Implementation of the UsageLibrary may look like below:
 ```   
 ```mTotalUsage``` returns total usage time in milliSeconds. To convert into string format, use library's in-built function i.e. ```UsageUtils.humanReadableMillis(mTotalUsage)```  
 
-```List<AppData> usageData``` list of used apps with usage stats. For futher details on ```AppData``` model, please dive into 
+```List<AppData> usageData``` list of used apps with usage stats. For further details on ```AppData``` model, please dive into 
 [AppAdapter.java](https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/app/src/main/java/com/example/appusage/AppAdapter.java)   
 
 <u>Have a look on final output:</u>    
