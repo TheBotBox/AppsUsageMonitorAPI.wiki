@@ -1,0 +1,1 @@
+[<strike>Duration</strike>](https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/appusagemonitor/src/main/java/bot/box/appusage/utils/Duration.java) is deprecated. Instead, use [DurationRange](https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/appusagemonitor/src/main/java/bot/box/appusage/utils/DurationRange.java)
