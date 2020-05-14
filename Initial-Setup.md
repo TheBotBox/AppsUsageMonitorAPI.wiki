@@ -13,4 +13,13 @@ For that, declare below line in the application's ```Manifest.xml```
           if (Monitor.hasUsagePermission())
         else
             Monitor.requestUsagePermission();
+```   
+also ask for `android.permission.READ_PHONE_STATE` permission if data usage is required. Neglect, if data usage in not required  
 ```
+ if (ContextCompat.checkSelfPermission(this,
+                Manifest.permission.READ_PHONE_STATE) != PackageManager.PERMISSION_GRANTED) {
+            ActivityCompat.requestPermissions(this,
+                    new String[]{Manifest.permission.READ_PHONE_STATE}, 100);
+        }
+```
+
