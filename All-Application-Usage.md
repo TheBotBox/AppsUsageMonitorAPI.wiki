@@ -2,13 +2,13 @@
 
 Once, permission has been granted, one can easily fetch the list of application used by calling,
 ```
-            Monitor.scan().getAppLists(this).fetchFor(Duration.TODAY);
+            Monitor.scan().getAppLists(this).fetchFor(DurationRange.TODAY);
 ```
 where ```.getAppList(UsageContracts.View mView)``` returns a callback in your view once the list has been fetched.
    
 further ```.fetchFor()``` requires the duration for which you want to query for usage details.   
-As of now, one can chose from 
-```Duration.TODAY```, ```Duration.YESTERDAY```, ```Duration.WEEK```, ```Duration.MONTH```    
+As of now, one can choose from 
+```DurationRange.TODAY```, ```DurationRange.YESTERDAY```, ```DurationRange.WEEK```, ```DurationRange.MONTH```    
 
 Final Implementation of the UsageLibrary may look like below:   
 ```
@@ -18,7 +18,7 @@ Final Implementation of the UsageLibrary may look like below:
     protected void onResume() {
         super.onResume();
         if (Monitor.hasUsagePermission()) {
-            Monitor.scan().getAppLists(this).fetchFor(Duration.TODAY);
+            Monitor.scan().getAppLists(this).fetchFor(DurationRange.TODAY);
             init();
         } else {
             Monitor.requestUsagePermission();
@@ -31,15 +31,19 @@ Final Implementation of the UsageLibrary may look like below:
        * 
        * @param usageData list of application that has been used within the duration for which query has been made.
        * @param mTotalUsage a sum total(in millis) of the usage by each and every app with in the request duration. 
-       * @param the same duration for which query has been made i.e.fetchFor(Duration...)
+       * @param the same duration for which query has been made i.e.fetchFor(DurationRange...)
        */
     }    
     
     @Override
-    public void showProgress() {}
+    public void showProgress() {
+        //optional
+    }
 
     @Override
-    public void hideProgress() {}
+    public void hideProgress() {
+        //optional
+    }
 }
 ```   
 ```mTotalUsage``` returns total usage time in milliSeconds. To convert into string format, use library's in-built function i.e. ```UsageUtils.humanReadableMillis(mTotalUsage)```  
