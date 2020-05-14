@@ -13,5 +13,9 @@ API will return a `List` of `List` of type [`TimeLine`](https://github.com/TheBo
 `List<List<TimeLine>>` returns the total number of the times the specific package has been opened and closed    
 ![-feature-graphic](https://user-images.githubusercontent.com/41512314/81976693-903cc400-9646-11ea-8b39-11fdbc6e4266.PNG)  
 The internal list is of fixed size `3`. Fetching index `0` will return the start time, similarly index `1` will return the exit time.    
-For further details, refer to the sample [app](https://github.com/TheBotBox/AppsUsageMonitorAPI/tree/master/app)
+For further details, refer to the sample [app](https://github.com/TheBotBox/AppsUsageMonitorAPI/tree/master/app)   
+
+<img src="https://github.com/TheBotBox/AppsUsageMonitorAPI/blob/master/snapshots/timeline.png" width="200">
+
+
  
