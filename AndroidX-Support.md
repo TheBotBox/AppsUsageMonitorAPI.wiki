@@ -1,0 +1,2 @@
+From [version 2](https://bintray.com/boxbotbarry/maven/appusagemonitor/2.0.1) onwards, the library is compatible with `androidx`   
+For support library compatibility, use [ ![Download](https://api.bintray.com/packages/boxbotbarry/maven/appusagemonitor/images/download.svg?version=1.0.2) ](https://bintray.com/boxbotbarry/maven/appusagemonitor/1.0.2/link)
